@@ -88,6 +88,15 @@ npm run build
 - **记录交易**: 在财务管理页面记录收入和支出
 - **安排预约**: 在日程管理页面创建预约
 
+## 文档
+
+详细的 API、组件与类型文档，含示例与用法：
+
+- 文档索引: docs/index.md
+- 服务器端 API 与中间件: docs/api/server.md
+- 前端组件与 Hook: docs/api/frontend.md
+- 领域模型与 DTO 类型: docs/api/models.md
+
 ## 屏幕截图
 
 ### 仪表盘
