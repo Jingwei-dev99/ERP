@@ -126,3 +126,7 @@ src/
 ## 许可证
 
 [MIT](LICENSE) 
+
+## 进一步阅读
+
+- 项目理解与快速上手：`docs/project_overview.md`
